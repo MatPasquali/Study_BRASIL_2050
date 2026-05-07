@@ -45,3 +45,7 @@ quote-style = "double"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
+pythonpath = ["src"]
+markers = [
+    "integration: testes que dependem da API SIDRA real (rede)",
+]
